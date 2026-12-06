@@ -1,0 +1,42 @@
+name: "기능 제안"
+description: "기능 개선 제안"
+title: "[feature] "
+body:
+  - type: textarea
+    id: detail-1
+    attributes:
+      label: "문제 및 사용 사례"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-2
+    attributes:
+      label: "제안하는 해결 방법"
+    validations:
+      required: false
+  - type: textarea
+    id: detail-3
+    attributes:
+      label: "대안"
+    validations:
+      required: false
+  - type: textarea
+    id: detail-4
+    attributes:
+      label: "완료 기준"
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Priority / 우선순위"
+      description: "확정된 경우에만 선택하세요."
+      options:
+        - "미정"
+        - "P0: 긴급"
+        - "P1: 높음"
+        - "P2: 보통"
+        - "P3: 낮음"
+      default: 0
+    validations:
+      required: false
